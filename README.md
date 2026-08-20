@@ -8,7 +8,7 @@ An Excel-based 12-month forecasting model designed to help users estimate upcomi
 
 ## Dashboard Preview
 
-![Annual Forecast Dashboard](https://1drv.ms/i/c/905555afe6ab9ad5/IQCSVfD8jVW7QKqKp97-HaKaARfDEdPX3cha1M6YRlv77bY?e=bMz4Ml)
+![Annual Forecast Dashboard](https://1drv.ms/i/c/905555afe6ab9ad5/IQCSVfD8jVW7QKqKp97-HaKaARfDEdPX3cha1M6YRlv77bY?e=bWEk7s)
 
 ## Project Overview
 
