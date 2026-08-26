@@ -8,7 +8,8 @@ An Excel-based 12-month forecasting model designed to help users estimate upcomi
 
 ## Dashboard Preview
 
-![Annual Forecast Dashboard](https://1drv.ms/i/c/905555afe6ab9ad5/IQCSVfD8jVW7QKqKp97-HaKaARfDEdPX3cha1M6YRlv77bY?e=bWEk7s)
+<img width="1873" height="733" alt="Credit_Card_Cash_Flow_ Dashboard png" src="https://github.com/user-attachments/assets/2d2fda9a-5fe4-41bc-8774-ec9d9941f537" />
+
 
 ## Project Overview
 
